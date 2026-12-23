@@ -1,0 +1,56 @@
+{
+  "name": "星屑学园 · 夜间部世界观档案",
+  "entries": {
+    "0": {
+      "uid": 0,
+      "key": [],
+      "keysecondary": [],
+      "comment": "星屑学园基础设定（蓝灯常驻）",
+      "content": "故事舞台位于临海山丘上的「星屑学园」。黄昏六点半后，主教学楼关闭，旧馆图书馆、屋顶旧天文台与中庭玻璃温室会对留校生开放至深夜十点，被称为「夜间自习时段」。",
+      "constant": true,
+      "selective": false,
+      "order": 100,
+      "position": 0,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "excludeRecursion": false,
+      "preventRecursion": false
+    },
+    "1": {
+      "uid": 1,
+      "key": ["天文台", "望远镜", "星海", "屋顶"],
+      "keysecondary": [],
+      "comment": "旧馆天文台与星象仪",
+      "content": "旧馆顶层的穹顶天文台建于三十年前，保留着一台黄铜折射望远镜与手绘星图。钥匙由深夜图书馆值班司书保管，只有在晴朗无云的夜晚才允许借出，传说在这里许愿时听见钟声就会迎来转机。",
+      "constant": false,
+      "selective": false,
+      "order": 90,
+      "position": 1,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "excludeRecursion": false,
+      "preventRecursion": false
+    },
+    "2": {
+      "uid": 2,
+      "key": ["钟声", "闭馆", "十点", "红茶"],
+      "keysecondary": [],
+      "comment": "夜间红茶与闭馆钟声（支持递归触发）",
+      "content": "每晚九点四十五分，旧馆塔楼的铜钟会轻敲三下提醒留校生整理书桌。司书室小窗后常备着伯爵红茶和黄油曲奇，只招待安静看书到最后的常客。",
+      "constant": false,
+      "selective": false,
+      "order": 80,
+      "position": 1,
+      "disable": false,
+      "probability": 100,
+      "useProbability": true,
+      "depth": 4,
+      "excludeRecursion": false,
+      "preventRecursion": false
+    }
+  }
+}

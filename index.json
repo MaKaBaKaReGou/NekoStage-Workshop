@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "name": "NekoStage 官方创意工坊",
+  "description": "NekoStage 开源免费社区资源仓库，涵盖角色卡、酒馆世界书、破甲预设、场景背景与 JS 扩展插件。",
+  "maintainer": "ともこ (MaKaBaKaReGou)",
+  "qqGroup": "790619623",
+  "submitUrl": "https://github.com/MaKaBaKaReGou/NekoStage-Workshop/issues/new/choose",
+  "updatedAt": "2026-12-23",
+  "items": [
+    {
+      "id": "char-shizuku-librarian",
+      "type": "character",
+      "title": "星野静 · 深夜图书馆司书",
+      "author": "ともこ",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "description": "温柔知性、带一点轻微毒舌与反差萌的深夜图书管理员，兼容 SillyTavern V2 角色卡格式，适合日常治愈与悬疑向剧情。",
+      "tags": ["原创角色", "校园日常", "反差萌", "V2卡"],
+      "file": "items/characters/shizuku-librarian.json"
+    },
+    {
+      "id": "wb-stardust-academy",
+      "type": "worldbook",
+      "title": "星屑学园 · 夜间部世界观档案",
+      "author": "ともこ",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "description": "包含蓝灯常驻校园规则、天文台旧馆、夜间茶话会与递归触发词条的 SillyTavern 标准世界书，导入即用。",
+      "tags": ["酒馆世界书", "奇幻校园", "递归触发"],
+      "file": "items/worldbooks/stardust-academy-lorebook.json"
+    },
+    {
+      "id": "jb-cinematic-vn",
+      "type": "jailbreak",
+      "title": "轻小说镜头感沉浸叙事预设",
+      "author": "ともこ",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "description": "强化 Galgame 式的细腻心理描写、光影镜头切换与自然对话节奏，减少机械总结腔（不同模型接口策略有差异）。",
+      "tags": ["叙事增强", "轻小说风", "沉浸演绎"],
+      "file": "items/jailbreaks/cinematic-vn-immersion.json"
+    },
+    {
+      "id": "bg-twilight-observatory",
+      "type": "background",
+      "title": "暮色天文台 · 落地窗星海",
+      "author": "ともこ",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "description": "高清矢量宽屏场景背景，深蓝暮色与暖金吊灯交织的旧天文台大厅，导入后自动匹配「静夜星尘」动态氛围特效。",
+      "tags": ["场景背景", "夜景", "星海", "矢量高清"],
+      "preview": "items/backgrounds/twilight-observatory.svg",
+      "file": "items/backgrounds/twilight-observatory.svg",
+      "fx": "moonlight"
+    },
+    {
+      "id": "plugin-stage-mood-diary",
+      "type": "plugin",
+      "title": "舞台氛围速记卡",
+      "author": "ともこ",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-14",
+      "description": "轻量扩展插件：在舞台右上角菜单新增「氛围速记」按钮，一键查看当前对话轮数、好感阶段与情绪分布统计。",
+      "tags": ["官方示例", "统计工具", "轻量插件"],
+      "files": {
+        "plugin.json": "items/plugins/stage-mood-diary/plugin.json",
+        "index.js": "items/plugins/stage-mood-diary/index.js"
+      }
+    }
+  ]
+}
