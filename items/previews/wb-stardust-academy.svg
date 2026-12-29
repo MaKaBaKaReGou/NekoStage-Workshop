@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1533"/>
+      <stop offset="56%" stop-color="#193368"/>
+      <stop offset="100%" stop-color="#354f85"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#a8d1ff" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#6fa8ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b1533" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0bd"/>
+      <stop offset="50%" stop-color="#e5b968"/>
+      <stop offset="100%" stop-color="#b9833a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <rect width="800" height="450" fill="url(#halo)"/>
+
+  <!-- Stars -->
+  <g fill="#f5f8ff" opacity="0.86">
+    <circle cx="96" cy="72" r="2"/><circle cx="164" cy="118" r="1.4"/><circle cx="242" cy="64" r="1.8"/>
+    <circle cx="566" cy="84" r="2.1"/><circle cx="648" cy="128" r="1.5"/><circle cx="718" cy="68" r="1.9"/>
+    <circle cx="122" cy="212" r="1.5"/><circle cx="688" cy="238" r="1.7"/><circle cx="606" cy="178" r="1.2"/>
+  </g>
+
+  <!-- Celestial astrolabe rings -->
+  <g fill="none" stroke="url(#gold)" opacity="0.65">
+    <circle cx="400" cy="206" r="142" stroke-width="2"/>
+    <circle cx="400" cy="206" r="122" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <ellipse cx="400" cy="206" rx="176" ry="52" stroke-width="1.8" transform="rotate(-18 400 206)"/>
+    <ellipse cx="400" cy="206" rx="164" ry="44" stroke-width="1.2" transform="rotate(20 400 206)"/>
+  </g>
+
+  <!-- Hilltop academy silhouette -->
+  <path d="M0 374 Q170 326 320 356 T620 342 Q720 330 800 356 V450 H0 Z" fill="#0d1730"/>
+  <path d="M0 398 Q220 364 430 390 T800 374 V450 H0 Z" fill="#081024"/>
+  <!-- Clocktower & dorm gables -->
+  <g fill="#122042">
+    <rect x="118" y="294" width="38" height="72"/>
+    <polygon points="110,294 137,246 164,294"/>
+    <circle cx="137" cy="316" r="9" fill="#ffe7ad" opacity="0.88"/>
+    <rect x="614" y="302" width="56" height="58"/>
+    <polygon points="606,302 642,272 678,302"/>
+    <rect x="628" y="318" width="10" height="16" fill="#ffdf9e" opacity="0.72"/>
+    <rect x="646" y="318" width="10" height="16" fill="#ffdf9e" opacity="0.72"/>
+  </g>
+
+  <!-- Open celestial lorebook -->
+  <g transform="translate(242,174)">
+    <path d="M0 44 Q78 8 158 44 Q238 8 316 44 L302 152 Q232 122 158 156 Q84 122 14 152 Z" fill="#1b2a52" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M16 48 Q84 20 158 52 Q232 20 300 48 L290 138 Q228 112 158 142 Q88 112 26 138 Z" fill="#f7efdc"/>
+    <path d="M158 52 V142" stroke="#cbb282" stroke-width="2.5"/>
+    <!-- Constellation diagram on left page -->
+    <g stroke="#5073b8" stroke-width="1.6" fill="#2f56a1">
+      <polyline points="54,96 86,70 118,86 134,64" fill="none"/>
+      <circle cx="54" cy="96" r="3"/><circle cx="86" cy="70" r="3.2"/>
+      <circle cx="118" cy="86" r="2.8"/><circle cx="134" cy="64" r="3"/>
+    </g>
+    <g stroke="#b9a37d" stroke-width="2" opacity="0.65">
+      <line x1="48" y1="114" x2="132" y2="114"/>
+      <line x1="48" y1="124" x2="116" y2="124"/>
+      <line x1="184" y1="68" x2="268" y2="68"/>
+      <line x1="184" y1="82" x2="264" y2="82"/>
+      <line x1="184" y1="96" x2="252" y2="96"/>
+      <line x1="184" y1="110" x2="260" y2="110"/>
+      <line x1="184" y1="124" x2="238" y2="124"/>
+    </g>
+    <!-- Rising starlight spark -->
+    <path d="M158 46 L163 22 L176 14 L163 6 L158 -16 L153 6 L140 14 L153 22 Z" fill="#fff0be"/>
+  </g>
+</svg>

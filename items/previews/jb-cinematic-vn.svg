@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c1d3e"/>
+      <stop offset="48%" stop-color="#6b3b5c"/>
+      <stop offset="100%" stop-color="#e39264"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="62%" cy="42%" r="42%">
+      <stop offset="0%" stop-color="#ffe7b5" stop-opacity="0.58"/>
+      <stop offset="60%" stop-color="#f28b82" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2c1d3e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffdcb0" stop-opacity="0.06"/>
+      <stop offset="48%" stop-color="#fff1cf" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffc2b4" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+
+  <!-- Cinematic letterbox subtle glow bands -->
+  <rect x="0" y="0" width="800" height="32" fill="#130c1d" opacity="0.55"/>
+  <rect x="0" y="418" width="800" height="32" fill="#130c1d" opacity="0.55"/>
+
+  <!-- Soft bokeh orbs -->
+  <g fill="#ffebd1" opacity="0.18">
+    <circle cx="154" cy="146" r="46"/>
+    <circle cx="650" cy="134" r="62"/>
+    <circle cx="566" cy="284" r="38"/>
+    <circle cx="242" cy="312" r="28"/>
+  </g>
+
+  <!-- Flowing dialogue light ribbons -->
+  <path d="M-20 264 C180 182, 340 340, 560 218 S740 160, 820 194" fill="none" stroke="url(#ribbon)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M-20 292 C210 218, 360 364, 590 248 S745 202, 820 226" fill="none" stroke="url(#ribbon)" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Director viewfinder brackets -->
+  <g fill="none" stroke="#fff4de" stroke-width="3.2" stroke-linecap="round" opacity="0.88">
+    <path d="M84 114 V72 H126"/>
+    <path d="M674 72 H716 V114"/>
+    <path d="M84 336 V378 H126"/>
+    <path d="M674 378 H716 V336"/>
+    <circle cx="400" cy="225" r="34" stroke-dasharray="6 8" stroke-width="1.6" opacity="0.65"/>
+    <line x1="382" y1="225" x2="418" y2="225" stroke-width="1.4" opacity="0.65"/>
+    <line x1="400" y1="207" x2="400" y2="243" stroke-width="1.4" opacity="0.65"/>
+  </g>
+
+  <!-- Feather quill silhouette -->
+  <g transform="translate(362,118) rotate(26)">
+    <path d="M40 0 C74 30, 80 108, 22 192 C10 132, 8 62, 40 0 Z" fill="#fff1d6" opacity="0.94"/>
+    <path d="M38 14 L18 228" stroke="#c88d5c" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M32 68 L54 58 M28 104 L52 94 M24 140 L44 132" stroke="#d8a87e" stroke-width="2" opacity="0.65"/>
+  </g>
+
+  <!-- Film ratio badge -->
+  <rect x="108" y="344" width="124" height="22" rx="11" fill="#181024" fill-opacity="0.52"/>
+  <text x="170" y="359" text-anchor="middle" fill="#ffe7c2" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">CINEMATIC 16:9</text>
+</svg>
