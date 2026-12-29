@@ -1,8 +1,8 @@
 {
   "id": "stage-mood-diary",
   "name": "舞台氛围速记卡",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "ともこ (MaKaBaKaReGou)",
-  "description": "在舞台右上角菜单新增「氛围速记」按钮，一键查看当前角色、场景、好感数值与对话统计。",
+  "description": "在舞台右上角菜单新增「氛围速记卡」与「注入舞台气氛」两个快捷按钮，演示快照统计、情绪计数与舞台事件注入。",
   "entry": "index.js"
 }
