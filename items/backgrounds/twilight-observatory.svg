@@ -1,50 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0a1026"/>
-      <stop offset="48%" stop-color="#1a2752"/>
-      <stop offset="80%" stop-color="#3c3566"/>
-      <stop offset="100%" stop-color="#6b4b6e"/>
+      <stop offset="0%" stop-color="#070c1e"/>
+      <stop offset="44%" stop-color="#172452"/>
+      <stop offset="76%" stop-color="#3c356b"/>
+      <stop offset="100%" stop-color="#7c5274"/>
     </linearGradient>
-    <radialGradient id="moonGlow" cx="72%" cy="28%" r="32%">
-      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.9"/>
-      <stop offset="28%" stop-color="#a8c7fa" stop-opacity="0.32"/>
+    <radialGradient id="nebulaA" cx="34%" cy="32%" r="30%">
+      <stop offset="0%" stop-color="#6ca8ff" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#7c63c9" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#070c1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaB" cx="68%" cy="56%" r="28%">
+      <stop offset="0%" stop-color="#f2a6c2" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#070c1e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="72%" cy="27%" r="32%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.94"/>
+      <stop offset="28%" stop-color="#a8c7fa" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#0a1026" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffe6a8" stop-opacity="0.72"/>
-      <stop offset="55%" stop-color="#f6b26b" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#ffe6a8" stop-opacity="0.78"/>
+      <stop offset="52%" stop-color="#f6b26b" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#f6b26b" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bcd7ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#bcd7ff" stop-opacity="0.02"/>
+    </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#191d33"/>
-      <stop offset="100%" stop-color="#0c0f1e"/>
+      <stop offset="0%" stop-color="#1b2038"/>
+      <stop offset="100%" stop-color="#0b0e1c"/>
     </linearGradient>
   </defs>
 
-  <!-- 暮色星海夜空 -->
+  <!-- 暮色星海与微光星云 -->
   <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#nebulaA)"/>
+  <rect width="1920" height="1080" fill="url(#nebulaB)"/>
   <rect width="1920" height="1080" fill="url(#moonGlow)"/>
 
+  <!-- 星座连线 -->
+  <g stroke="#a8c7fa" stroke-width="1.5" opacity="0.24" fill="none">
+    <polyline points="480,248 610,192 738,242 842,168"/>
+    <polyline points="990,224 1094,162 1196,214 1138,312"/>
+  </g>
+
   <!-- 星辰点缀 -->
-  <g fill="#f3f7ff" opacity="0.82">
+  <g fill="#f3f7ff" opacity="0.88">
     <circle cx="240" cy="180" r="2.2"/><circle cx="380" cy="120" r="1.5"/>
-    <circle cx="520" cy="240" r="2.6"/><circle cx="670" cy="150" r="1.8"/>
-    <circle cx="810" cy="210" r="1.4"/><circle cx="960" cy="110" r="2.4"/>
-    <circle cx="1120" cy="190" r="1.6"/><circle cx="1290" cy="140" r="2.1"/>
-    <circle cx="1510" cy="220" r="2.5"/><circle cx="1660" cy="150" r="1.7"/>
-    <circle cx="1760" cy="290" r="2.0"/><circle cx="430" cy="360" r="1.4"/>
-    <circle cx="1050" cy="320" r="1.9"/><circle cx="1440" cy="390" r="1.5"/>
+    <circle cx="480" cy="248" r="2.8"/><circle cx="610" cy="192" r="2.5"/>
+    <circle cx="738" cy="242" r="2.2"/><circle cx="842" cy="168" r="3.0"/>
+    <circle cx="990" cy="224" r="2.6"/><circle cx="1094" cy="162" r="2.2"/>
+    <circle cx="1196" cy="214" r="2.4"/><circle cx="1138" cy="312" r="2.0"/>
+    <circle cx="1290" cy="140" r="2.1"/><circle cx="1510" cy="220" r="2.5"/>
+    <circle cx="1660" cy="150" r="1.7"/><circle cx="1760" cy="290" r="2.0"/>
+    <circle cx="430" cy="360" r="1.4"/><circle cx="1050" cy="320" r="1.9"/>
+    <circle cx="1440" cy="390" r="1.5"/>
   </g>
 
   <!-- 弦月与云带 -->
-  <circle cx="1380" cy="295" r="56" fill="#fff7e2" opacity="0.92"/>
-  <circle cx="1400" cy="285" r="50" fill="#1b2852"/>
-  <path d="M0 740 Q 420 675 880 730 T 1920 710 L 1920 860 L 0 860 Z" fill="#232447" opacity="0.58"/>
+  <circle cx="1380" cy="292" r="58" fill="#fff7e2" opacity="0.94"/>
+  <circle cx="1402" cy="282" r="51" fill="#192652"/>
+  <path d="M0 736 Q420 668 880 726 T1920 704 L1920 860 L0 860 Z" fill="#23244a" opacity="0.62"/>
+  <path d="M0 784 Q560 742 1180 788 T1920 756 L1920 860 L0 860 Z" fill="#191c38" opacity="0.72"/>
 
   <!-- 天文台拱形巨型落地窗框 -->
-  <path d="M0 0 H1920 V1080 H0 Z M260 820 V430 A700 410 0 0 1 1660 430 V820 Z" fill="#101526" fill-rule="evenodd"/>
-  <path d="M260 820 V430 A700 410 0 0 1 1660 430 V820" fill="none" stroke="#2f3a5c" stroke-width="14"/>
+  <path d="M0 0 H1920 V1080 H0 Z M260 820 V430 A700 410 0 0 1 1660 430 V820 Z" fill="#0f1426" fill-rule="evenodd"/>
+  <path d="M260 820 V430 A700 410 0 0 1 1660 430 V820" fill="none" stroke="#313d61" stroke-width="14"/>
   <g stroke="#242e4d" stroke-width="8" opacity="0.9">
     <line x1="610" y1="95" x2="610" y2="820"/>
     <line x1="960" y1="20" x2="960" y2="820"/>
@@ -53,24 +77,38 @@
     <line x1="260" y1="650" x2="1660" y2="650"/>
   </g>
 
-  <!-- 橡木地板与窗光倒影 -->
+  <!-- 橡木地板与斜洒月光 -->
   <rect x="0" y="820" width="1920" height="260" fill="url(#floor)"/>
-  <polygon points="320,820 1600,820 1760,1080 160,1080" fill="#8ab4f8" opacity="0.08"/>
+  <polygon points="960,820 1560,820 1740,1080 760,1080" fill="url(#beam)"/>
+  <polygon points="320,820 920,820 1100,1080 140,1080" fill="#8ab4f8" opacity="0.06"/>
 
-  <!-- 左侧黄铜星象望远镜剪影 -->
-  <g transform="translate(360,590)" fill="#1c2238" stroke="#455078" stroke-width="3">
+  <!-- 左侧黄铜星象望远镜 -->
+  <g transform="translate(360,590)" fill="#1c2238" stroke="#57638f" stroke-width="3">
     <line x1="90" y1="100" x2="20" y2="255" stroke-width="10"/>
     <line x1="90" y1="100" x2="155" y2="255" stroke-width="10"/>
     <line x1="90" y1="100" x2="90" y2="265" stroke-width="8"/>
     <g transform="rotate(-28 90 95)">
-      <rect x="-25" y="74" width="245" height="36" rx="14" fill="#272e47"/>
-      <rect x="195" y="68" width="46" height="48" rx="8" fill="#3a4263"/>
+      <rect x="-25" y="74" width="245" height="36" rx="14" fill="#2c3554"/>
+      <rect x="195" y="68" width="46" height="48" rx="8" fill="#46527a"/>
+      <rect x="165" y="70" width="12" height="44" fill="#c79e65" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- 右侧小圆桌与摊开星图 -->
+  <g transform="translate(1320,766)">
+    <rect x="76" y="42" width="16" height="106" fill="#1b1f33"/>
+    <ellipse cx="84" cy="148" rx="54" ry="12" fill="#121626"/>
+    <ellipse cx="84" cy="36" rx="96" ry="20" fill="#2d2b45" stroke="#5a567a" stroke-width="3"/>
+    <path d="M26 32 Q66 18 106 32 Q122 24 142 32 L134 46 Q94 34 62 46 Q42 38 22 46 Z" fill="#efe3c8"/>
+    <g stroke="#6484c4" stroke-width="1.4" opacity="0.72">
+      <line x1="48" y1="31" x2="82" y2="27"/>
+      <line x1="82" y1="27" x2="112" y2="34"/>
     </g>
   </g>
 
   <!-- 右侧暖光吊灯 -->
   <line x1="1560" y1="0" x2="1560" y2="260" stroke="#3c4668" stroke-width="4"/>
-  <circle cx="1560" cy="292" r="190" fill="url(#lampGlow)"/>
-  <ellipse cx="1560" cy="272" rx="34" ry="12" fill="#323b59"/>
+  <circle cx="1560" cy="292" r="210" fill="url(#lampGlow)"/>
+  <ellipse cx="1560" cy="272" rx="36" ry="12" fill="#323b59"/>
   <circle cx="1560" cy="288" r="16" fill="#fff2cc"/>
 </svg>
