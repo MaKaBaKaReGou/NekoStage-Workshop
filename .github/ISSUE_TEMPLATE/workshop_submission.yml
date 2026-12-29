@@ -1,0 +1,87 @@
+name: 创意工坊作品投稿
+description: 向 NekoStage 社区创意工坊提交角色卡、酒馆世界书、破甲预设、场景背景或扩展插件
+title: "[Workshop] "
+labels: ["workshop-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享原创内容！如果已经在 NekoStage 客户端内配置了直传网关，也可以直接点击「一键投稿作品」免登提交。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 作品分类
+      options:
+        - character（角色卡）
+        - worldbook（酒馆世界书）
+        - jailbreak（破甲预设）
+        - background（场景背景）
+        - plugin（扩展插件）
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 作品标题
+      placeholder: 例如：星野静 · 深夜图书馆司书
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者署名
+      placeholder: 你的昵称
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      value: "1.0.0"
+    validations:
+      required: false
+  - type: input
+    id: tags
+    attributes:
+      label: 标签（逗号分隔，最多 8 个）
+      placeholder: 原创角色, 日常治愈, V2卡
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 作品简介
+      placeholder: 简单介绍设定亮点、适用场景或使用说明（不超过 320 字）
+    validations:
+      required: true
+  - type: dropdown
+    id: fx
+    attributes:
+      label: 推荐动态氛围特效（仅场景背景填写）
+      options:
+        - auto
+        - sunbeam
+        - sunset
+        - rain
+        - moonlight
+        - sakura
+        - snow
+        - firefly
+        - none
+    validations:
+      required: false
+  - type: textarea
+    id: attachment
+    attributes:
+      label: 作品文件 / 投稿包附件
+      description: 请将作品文件（PNG / JSON / TXT / SVG / JS 或客户端导出的投稿包与元数据 JSON）直接拖拽到下方编辑框内。
+      placeholder: 将文件拖放到此处，或贴上公开下载链接……
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我确认该作品不包含恶意代码或未授权侵权素材，同意按开源社区方式公开分享
+          required: true
