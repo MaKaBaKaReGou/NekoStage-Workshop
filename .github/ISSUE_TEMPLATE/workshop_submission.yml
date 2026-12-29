@@ -67,7 +67,7 @@ body:
         - sakura
         - snow
         - firefly
-        - none
+        - none（无特效）
     validations:
       required: false
   - type: textarea
